@@ -136,4 +136,8 @@ public class Library {
 
         item.returnItem();
     }
+
+    public List<LibraryItem> getItems() {
+        return Collections.unmodifiableList(items);
+    }
 }
